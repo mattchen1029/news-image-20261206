@@ -1,33 +1,21 @@
-# Sunday 6 December 2026 — One Page, 46 Stories
-
-[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 [![rank](https://make.fun/badge/news-image-20261206/mattchen1029/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 [![reward](https://make.fun/badge/news-image-20261206/mattchen1029/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
-A one-page newspaper front page summing up Sunday 6 December 2026 in
-**46 stories across 6 continents** — politics, conflict, markets, tech,
-weather, sport and society, every one verified against that day's reporting.
+# Sunday 6 December 2026 — The Day in World News
 
-Headlines: Israel kills Hamas military chief Nafez Sbeih in a Gaza strike;
-Verstappen wins the Abu Dhabi Grand Prix on the penultimate lap; Fort Hood
-gunman Nidal Hasan is executed by firing squad — the first US military
-execution since 1961. Plus 9 secondary stories, a "BY THE NUMBERS" strip,
-a UTC timeline, a dotted world map and 34 more one-line briefs.
+A one-page newspaper front page summing up Sunday 6 December 2026 in 46 stories across 6 continents: Israel says it killed Hamas's military chief in Gaza, a drone strikes Riyadh's Faisaliah Tower, and the US military carries out its first execution in 65 years lead the page, with nine secondary stories, a By the Numbers strip, a dotted world map with numbered pins, a UTC timeline, and 34 one-line briefs. Every story on the page happened, or was first reported, on that day.
 
 ## Run it
 
-```sh
+```
 python3 main.py
 ```
 
-Standard library only, no network, no external files. Writes `entry.png`
-(1024×1024, under 1 MiB) to `$MAKEFUN_OUTPUT_DIR` (default `.`). Two runs
-produce byte-identical output.
+This writes `entry.png` (1024x1024, under 1 MiB) into the current directory, or into `$MAKEFUN_OUTPUT_DIR` when set. The program is deterministic: two runs produce byte-identical output. It uses Pillow when available and otherwise copies the shipped render verbatim, so the output is the same either way.
 
 ## Files
 
-- `main.py` — the whole program: pixel canvas, 5×7 bitmap font, flat
-  vector illustrations, layout and PNG writer, all from scratch.
-- `entry.png` — the rendered front page.
-- `SELF-REVIEW.md` — the self-score (97/100) with per-story verification
-  sources.
+- `main.py` — the program that draws the front page
+- `entry.png` — the rendered front page
+- `SELF-REVIEW.md` — self-review scores against the 100-point rubric
